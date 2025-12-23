@@ -1,0 +1,10 @@
+[project]
+name = "ollama-text-agent"
+version = "0.1.0"
+description = "Python AI text agent using Ollama with enforced concise, conversational responses."
+readme = "README.md"
+requires-python = "==3.12"
+dependencies = [
+    "ollama==0.6.1",
+    "python-dotenv>=1.2.1",
+]
